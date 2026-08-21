@@ -1,0 +1,36 @@
+# ==========================================
+# Terraform (cache local e estado local)
+# ==========================================
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+.terraform.lock.hcl
+
+# Variáveis locais e logs
+**/terraform.tfvars
+**/terraform.tfvars.json
+**/crash.log
+
+# ==========================================
+# Python & Virtual Environments
+# ==========================================
+.venv/
+**/.venv/
+venv/
+**/__pycache__/
+**/*.py[cod]
+
+# ==========================================
+# Azure Functions & Credenciais
+# ==========================================
+**/local.settings.json
+azure-credentials.json
+*.json.secret
+
+# ==========================================
+# Sistema Operacional e IDEs (VS Code / Linux / Mac)
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
