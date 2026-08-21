@@ -18,7 +18,7 @@ variable "function_app_name" {
  default = "func-queimadas"
 }
 variable "storage_account_name" {
- default = "stqueimadasfunc"
+ default = "stqueimadasfunc561541"
 }
 # As variaveis acr_name, aci_name e webapp_image_tag serao
 # adicionadas neste mesmo arquivo no Dia 2.
